@@ -17,13 +17,13 @@ estimator-rest: 2026.08.01_106_master
 forecasting: 2026.11.00_5724_master
 forecasting-ui: 2026.10.01_5662_master
 iam: 2026.11.00_1104_master
-incentadminserver: 2026.11.01_1862_master
+incentadminserver: 2026.11.02_1890_master
 incentadminui: 2026.11.00_838_master
 inmemcalc: 2026.11.00_971_master
 inmemcalc2: 2026.11.00_971_master
 jsql-builder-deployment: 2026.11.00_114_main
 metadata-service: 2026.11.00_1477_master
-msgincent: 2026.08.07_1809_master
+msgincent: 2026.11.02_1890_master
 nova-app-designer-deployment: 2024.08.0_1337_main
 nova-app-viewer-deployment: 2024.08.0_262_main
 nova-components-deployment: 2026.11.00_4640_main
@@ -65,7 +65,7 @@ xprocessflow: 2026.03.0_345_master
 xqueue: 2026.11.00_293_master
 xsp: 2026.08.01_625_master
 xswattool: 2026.06.05_256_master
-xtoolkit: 2026.08.02_849_master
+xtoolkit: 2026.11.00_889_master
 xtranslationservice: 2026.08.00_125_master
 nova-ingress: 1.7.3
 insightsuiv2: 2026.08.1_24_master
