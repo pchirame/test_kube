@@ -1,4 +1,4 @@
-ads: 2026-11_26735_master
+ads: 2026-11-HF2_26849_master
 ads-incent: 2.1.6_2311_master
 ads-dis: 2026-11_308_master
 calcbox: 2026.11.00_491_master
