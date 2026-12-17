@@ -14,7 +14,7 @@ dis: 2026.10.1_2435_master
 docusign-service: 2026.05.03_182_master
 emailtemplateservice: 2026.08.01_105_master
 estimator-rest: 2026.08.01_106_master
-forecasting: 2026.11.00_5724_master
+forecasting: 2026.11.00_5831_master
 forecasting-ui: 2026.11.00_5831_master
 iam: 2026.11.00_1104_master
 incentadminserver: 2026.11.02_1890_master
