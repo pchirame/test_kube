@@ -17,7 +17,7 @@ estimator-rest: 2026.08.01_106_master
 forecasting: 2026.11.00_5831_master
 forecasting-ui: 2026.11.00_5831_master
 iam: 2026.11.00_1104_master
-incentadminserver: 2026.11.02_1890_master
+incentadminserver: 2026.11.03_1948_master
 incentadminui: 2026.11.00_838_master
 inmemcalc: 2026.11.00_971_master
 inmemcalc2: 2026.11.00_971_master
@@ -70,6 +70,6 @@ xtoolkit: 2026.11.00_889_master
 xtranslationservice: 2026.08.00_125_master
 nova-ingress: 1.7.3
 insightsuiv2: 2026.08.1_24_master
-connect: 2026.08.11_174_master
+connect: 2026.11.03_237_master
 nova-map: 2026.11.00_169_main
 incent-hosted-webui: master-3205823693
