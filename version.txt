@@ -29,7 +29,7 @@ nova-app-viewer-deployment: 2024.08.0_262_main
 nova-components-deployment: 2026.11.00_4871_main
 nova-custom-apps-ui-deployment: 2026.11.00_390_main
 nova-framework-ui-deployment: 2026.11.00_736_main
-nova-platform-design-system-deployment: 1.0.0_662_main
+nova-platform-design-system-deployment: 1.0.0_817_main
 nova-query-sandbox-deployment: 2026.11.00_167_main
 nova-xactly-sheet-deployment: 1.0.0_140_main
 nova-xdbc-client-deployment: 1.1.0_198_main
