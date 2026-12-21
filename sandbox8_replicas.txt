@@ -41,7 +41,7 @@ xactly-sheet-deployment: 2
 xauditservice: 2
 xbpm: 2
 xcachewt: 4
-xcomputeadmin: 2
+xcomputeadmin: 1
 xcomputeadminui: 2
 xcomputemonitoring: 1
 xcomputenodeagent: 1
