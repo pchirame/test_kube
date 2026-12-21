@@ -16,7 +16,7 @@ euiam: 2
 inmemcalc: 3
 jsql-builder-deployment: 2
 metadata-service: 2
-incentadminui: 1
+incentadminui: 2
 incentadminserver: 6
 incent-hosted-webui: 2
 nova-map: 2
