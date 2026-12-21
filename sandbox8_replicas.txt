@@ -8,6 +8,7 @@ docusign-service: 1
 emailtemplateservice: 2
 estimator-rest: 2
 iam: 2
+euiam: 2
 inmemcalc: 3
 jsql-builder-deployment: 2
 metadata-service: 2
