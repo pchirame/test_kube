@@ -17,7 +17,7 @@ estimator-rest: 2026.08.01_106_master
 forecasting: 2026.11.00_5831_master
 forecasting-ui: 2026.11.00_5831_master
 iam: 2026.11.00_1104_master
-incentadminserver: 2026.11.03_1948_master
+incentadminserver: 2026.11.04_1972_master
 incentadminui: 2026.11.00_838_master
 inmemcalc: 2026.11.00_971_master
 inmemcalc2: 2026.11.00_971_master
@@ -55,7 +55,7 @@ xdocapprovals: 2026.08.01_354_master
 xdocapprovals-pdf: 2026.05.02_141_master
 xdocgen: 2026.08.00_101_master
 xexternalprocess: 2026.08.01_90_master
-xgateway: 2026.11.01_685_master
+xgateway: 2026.11.03_749_master
 xgridmgrplandoc: 2026.05.01_130_master
 xintegrationservice: 2026.05.01_185_master
 xmboserver: 2026.08.00_348_master
