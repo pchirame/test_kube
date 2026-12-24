@@ -1,6 +1,6 @@
-ads: 2026-12_27290_master
+ads: 2026-12-HF1_27417_master
 ads-incent: 2026.12.0_2437_master
-ads-dis: 2026-12_368_master
+ads-dis: 2026-12-1_376_master
 calcbox: 2026.12.00_558_master
 carest: 2026.08.01_165_main
 comms: 2026.02.0_188_master
@@ -14,9 +14,9 @@ dis: 2026.10.1_2435_master
 docusign-service: 2026.05.03_182_master
 emailtemplateservice: 2026.08.01_105_master
 estimator-rest: 2026.08.01_106_master
-forecasting: 2026.11.00_5831_master
+forecasting: 2026.11.00_5858_master
 forecasting-ui: 2026.11.00_5831_master
-iam: 2026.11.00_1104_master
+iam: 2026.11.01_1177_master
 incentadminserver: 2026.11.04_1972_master
 incentadminui: 2026.11.00_838_master
 inmemcalc: 2026.11.00_971_master
