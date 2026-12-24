@@ -5,7 +5,7 @@ calcbox: 2026.12.00_558_master
 carest: 2026.08.01_165_main
 comms: 2026.02.0_188_master
 caweb: 2026.11.00-RELASE_33_master
-euiam: 2026.11.00_1104_master
+euiam: 2026.11.01_1177_master
 connect-ui: 2026.08.3_128_master
 datalake-insights: 2026.10.0_309_master
 datalake-restapp: 2026.05.00_200_master
